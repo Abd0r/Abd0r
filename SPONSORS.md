@@ -1,111 +1,98 @@
-# GitHub Sponsors profile copy (README-matched)
+# GitHub Sponsors copy — paste-ready
 
-Paste the **Full description** block into:
-https://github.com/sponsors/Abd0r/dashboard  
-→ Profile → Introduction / full description
+Paste the **Full description** into the Sponsors dashboard
+(https://github.com/sponsors/Abd0r/dashboard → Profile → Introduction / full description)
+and the **Short description** into the short blurb field.
+Tiers are listed at the bottom so the dashboard descriptions can be updated to match.
 
-Paste the **Short description** into the short blurb field (replaces the default  
-`Support ra2157218-boop's open source work`).
-
-Assets live in this repo (`Abd0r/Abd0r`) so paths match the profile README.
-
----
-
-## Short description (≤160 chars recommended)
-
-```
-17 · open AI research · Porcupine agent · NanoG1 · Quatrix/FEA/GEKO · compute + time for independent OSS
-```
+Everything below is plain Markdown + `shields.io` flat-square badges (same scheme as
+`Abd0r/Abd0r` README): no HTML, no SVG assets, no retired-project mentions.
 
 ---
 
-## Full description (GitHub-flavored Markdown, **under 5000 chars**)
+## Short description (135 chars, limit ~160)
+
+```text
+17 · India · self-taught · Independent Researcher. Porcupine (MIT agent) · Quatrix · FEA · open math. Compute + time for open research.
+```
+
+---
+
+## Full description (Markdown, under 5000 chars — ~3.3k)
 
 ```markdown
-<div align="center">
-  <img src="https://github.com/Abd0r/Abd0r/blob/main/ghost_sprite.svg?raw=true" alt="pixel ghost" height="72" />
-  <img src="https://github.com/Abd0r/Abd0r/blob/main/ghost_speech.svg?raw=true" alt="hello, I am Abdur" height="66" />
-  <p><code>17 :: IN :: SELF-TAUGHT :: OPEN RESEARCH</code></p>
-  <a href="https://x.com/SyedAbdurR2hman"><img src="https://img.shields.io/badge/X-0F172A?style=for-the-badge&logo=x&logoColor=39FF14" height="20" alt="X" /></a>
-  <a href="https://huggingface.co/Abd0r"><img src="https://img.shields.io/badge/HF-0F172A?style=for-the-badge&logo=huggingface&logoColor=4ADE80" height="20" alt="HF" /></a>
-  <a href="https://orcid.org/0009-0004-6611-2918"><img src="https://img.shields.io/badge/ORCID-0F172A?style=for-the-badge&logo=orcid&logoColor=4ADE80" height="20" alt="ORCID" /></a>
-  <a href="https://pypi.org/user/SyedAbdurR2hman/"><img src="https://img.shields.io/badge/PyPI-0F172A?style=for-the-badge&logo=pypi&logoColor=39FF14" height="20" alt="PyPI" /></a>
-</div>
-
-<img src="https://github.com/Abd0r/Abd0r/blob/main/divider.svg?raw=true" alt="" width="100%" />
+`17 · India · self-taught` · Independent Researcher
 
 ## Why sponsor
 
-**Syed Abdur Rehman Ali** (`@Abd0r`) — 17, India, Independent Researcher. No lab. Solo work on [Porcupine](https://github.com/Abd0r/porcupineai) (the open-source safe-autonomy agent), architectures (Quatrix / SAVO / Q-Compass, FEA, GEKO) and **NanoG1** (cancer foundation model path). Open source when it helps.
+**Syed Abdur Rehman Ali** (`@Abd0r`) — 17, India, Independent Researcher. No lab. Solo work on [Porcupine](https://github.com/Abd0r/porcupineai) (the open-source safe-autonomy agent, MIT), architectures ([Quatrix](https://github.com/Abd0r/quatrix), [FEA](https://github.com/Abd0r/FEA), [GEKO](https://github.com/Abd0r/GEKO)) and open mathematics ([GA-1](https://github.com/Abd0r/GA-1-Public), [Collatz m-cycles](https://github.com/Abd0r/collatz-m-cycles-launch-gate), [Syracuse Fourier decay](https://github.com/Abd0r/syracuse-tilted-fourier-decay)). Open source when it helps.
 
-Sponsorship buys **time and compute** a 6GB-laptop stack cannot invent.
+Sponsorship buys **time and compute** a 6GB-laptop rig cannot invent.
 
 ## Where money goes
 
-- Porcupine development + benchmark compute (the trust-first open agent, MIT)
-- Compute for NanoG1 + Quatrix ablations  
-- Datasets / storage for multimodal oncology work  
-- Paper + OSS maintenance (FEA, Quatrix, GEKO, Porcupine)  
-- Keeping research public when licenses allow  
-
-<img src="https://github.com/Abd0r/Abd0r/blob/main/divider.svg?raw=true" alt="" width="100%" />
+- Porcupine development + benchmark compute (MIT, public repo)
+- Quatrix ablations + small-scale training runs
+- FEA V4 heavy DFT templates + electro-thermal simulation sweeps
+- Paper + OSS maintenance (FEA, Quatrix, GEKO, Porcupine, math preprints)
+- Keeping research public when licenses allow
 
 ## Active work
 
-### <img src="https://github.com/Abd0r/Abd0r/blob/main/PORCUPINE_avatar.svg?raw=true" width="28" align="absmiddle" alt="PORCUPINE icon: pixel terminal agent" /> Porcupine
-Safe autonomous AI agent, terminal-first. Sub-agents with live Web-of-Thought messaging, Ask/Normal/Auto permission modes, evidence-backed learning with rollback, MCP client, 64 skills across 18 stacks. Published harness results: Aider Polyglot 86.2%, Terminal-Bench 80.8% (DeepSeek V4 Flash). [GitHub](https://github.com/Abd0r/porcupineai) · [npm](https://www.npmjs.com/package/@porcupineai/porcupineai)
+### Porcupine
+Safe autonomous AI agent, terminal-first. Sub-agents with live Web-of-Thought messaging, Ask/Normal/Auto permission modes, a fail-closed safety gate, evidence-backed learning with rollback, MCP client, 64 skills across 18 stacks — one npm package, MIT. Published harness results: Aider Polyglot 86.2%, Terminal-Bench 80.8% (DeepSeek V4 Flash).
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=FFFFFF)](https://github.com/Abd0r/porcupineai)
+[![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=FFFFFF)](https://www.npmjs.com/package/@porcupineai/porcupineai)
 
-### <img src="https://github.com/Abd0r/Abd0r/blob/main/FEA_avatar.svg?raw=true" width="20" align="absmiddle" alt="" /> FEA
-Transistor-free computing on H-passivated silicon. [GitHub](https://github.com/Abd0r/FEA) · [Zenodo](https://doi.org/10.5281/zenodo.19559255)
+### FEA — Free Electron Absorption Architecture
+Transistor-free computing on hydrogen-terminated silicon. V4 (`v4.0.0`) is a simulation-only device contract — nothing fabricated or measured: 0.89–1.44 TB in 16 stacked 3C-SiC layers, 283 TOPS/W local INT8 MAC, under 10⁻⁴ pattern damage over 10 yr up to 110 °C.
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=FFFFFF)](https://github.com/Abd0r/FEA)
+[![Zenodo v4.0.0](https://img.shields.io/badge/Zenodo_v4.0.0-0F6FC6?style=flat-square&logo=zenodo&logoColor=FFFFFF)](https://doi.org/10.5281/zenodo.24948304)
+[![Concept DOI](https://img.shields.io/badge/Concept_DOI-0F6FC6?style=flat-square&logo=zenodo&logoColor=FFFFFF)](https://doi.org/10.5281/zenodo.21902251)
 
-### <img src="https://github.com/Abd0r/Abd0r/blob/main/Quatrix_avatar.svg?raw=true" width="20" align="absmiddle" alt="" /> Quatrix (Q-Compass + SAVO)
-3 attention projections instead of 4. ~16× smaller KV-cache at small-scale validation. [GitHub](https://github.com/Abd0r/quatrix) · [PyPI](https://pypi.org/project/quatrix/)
+### Quatrix (Q-Compass + SAVO)
+Three attention projections instead of four; content routes through a rank-*r* `state ⊙ action` matrix grounded in RL navigation. Validated at small scale only.
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=FFFFFF)](https://github.com/Abd0r/quatrix)
+[![PyPI](https://img.shields.io/badge/PyPI-3775A9?style=flat-square&logo=pypi&logoColor=FFFFFF)](https://pypi.org/project/quatrix/)
 
-### <img src="https://github.com/Abd0r/Abd0r/blob/main/GEKO_avatar.svg?raw=true" width="20" align="absmiddle" alt="" /> GEKO
-Skip samples the model already knows; route compute to hard ones. [GitHub](https://github.com/Abd0r/GEKO) · [PyPI](https://pypi.org/project/gekolib/) · [Demo](https://huggingface.co/spaces/Abd0r/GEKO)
+### GEKO — Gradient-Efficient Knowledge Optimization
+Fine-tuning that skips samples the model already knows; compute is routed to hard samples. Up to 80% compute savings at scale.
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=FFFFFF)](https://github.com/Abd0r/GEKO)
+[![PyPI](https://img.shields.io/badge/PyPI-3775A9?style=flat-square&logo=pypi&logoColor=FFFFFF)](https://pypi.org/project/gekolib/)
+[![Demo](https://img.shields.io/badge/Demo-FFD21E?style=flat-square&logo=huggingface&logoColor=000000)](https://huggingface.co/spaces/Abd0r/GEKO)
 
-### <img src="https://github.com/Abd0r/Abd0r/blob/main/ANM_avatar.svg?raw=true" width="20" align="absmiddle" alt="" /> Artificial Neural Mesh V0
-Modular multi-agent architecture. [GitHub](https://github.com/Abd0r/Artificial-Neural-Mesh-V0)
-
-<img src="https://github.com/Abd0r/Abd0r/blob/main/divider_ham.svg?raw=true" alt="" width="100%" />
-
-### <img src="https://github.com/Abd0r/Abd0r/blob/main/HAM_avatar.svg?raw=true" width="20" align="absmiddle" alt="" /> H.A.M
-Personal agent on [Hermes Agent](https://github.com/NousResearch/hermes-agent) — research, coding, PRs. Early stage.
-
-<img src="https://github.com/Abd0r/Abd0r/blob/main/divider_ham.svg?raw=true" alt="" width="100%" />
-
-<div align="center">
-  <img src="https://github.com/Abd0r/Abd0r/blob/main/nanog_avatar.svg?raw=true" alt="NanoG1" width="100" />
-  <br/>
-  <code>NANOG1 :: ~200-300M cancer foundation path (histo / radiology / TCGA) via Quatrix</code>
-  <br/>
-  <img src="https://github.com/Abd0r/Abd0r/blob/main/loading_bar.svg?raw=true" alt="loading" width="200" />
-  <br/>
-  <code>still training, still loading</code>
-</div>
-
----
+### Math (Lean 4 + verifiers)
+- **GA-1** — Lean 4 formalization for Mahler's Z-number problem; remaining 50/50 wall open, no proof of Mahler's conjecture claimed. [GitHub](https://github.com/Abd0r/GA-1-Public)
+- **Collatz m-cycles** — no nontrivial m-cycle for m ≤ 126 (conditional on Bařina 2025, n < 2⁷¹); paper + zero-`sorry` Lean 4. [GitHub](https://github.com/Abd0r/collatz-m-cycles-launch-gate)
+- **Syracuse Fourier decay** — uniform pointwise decay for supercritical tilted 3-adic Syracuse measures; Python verifier. [GitHub](https://github.com/Abd0r/syracuse-tilted-fourier-decay)
 
 Any amount helps. Monthly or one-time — both keep independent open research moving.
 ```
 
 ---
 
-## Suggested tiers (create in Sponsors dashboard → Tiers)
+## Tiers (dashboard → Tiers)
 
-| Amount | Name | Description |
-|---|---|---|
-| **$1 / mo** | `pixel spark` | Thanks + name on the sponsor wall. Funds a coffee-or-two of cloud credits. |
-| **$5 / mo** | `KV cache` | Helps cover dataset storage + small training runs. |
-| **$15 / mo** | `SAVO cell` | Meaningful compute share toward NanoG1 / Quatrix ablations. |
-| **$50 / mo** | `research cell` | Serious monthly compute. Optional: early notes / shout-out on X when you want one. |
-| **$5 one-time** | `one-shot spark` | One-time thank-you. Same spirit, no subscription. |
-| **$25 one-time** | `one-shot run` | Covers a focused experiment or paper revision sprint. |
-
-Tier body copy can reuse the short lines above; keep perks honest (no private product promises).
+| Billing | Amount | Name | Description |
+|---|---|---|---|
+| Monthly | $1 | `pixel spark` | Thanks + name on the sponsor wall. Funds a coffee-or-two of cloud credits for independent open research. |
+| Monthly | $5 | `KV cache` | Helps cover dataset storage + small training runs for Quatrix ablations. |
+| Monthly | $15 | `SAVO cell` | Meaningful monthly compute share toward Quatrix scale-ups. Independent open research, no lab affiliation. |
+| Monthly | $50 | `research cell` | Serious monthly compute. Optional early notes or an X shout-out when you want one. Keeps FEA / Quatrix / GEKO / Porcupine moving in public. |
+| One-time | $5 | `one-shot spark` | One-time thank-you. Same spirit, no subscription. |
+| One-time | $25 | `one-shot run` | Covers a focused experiment or paper revision sprint. |
 
 ---
 
-## API note
+## Dashboard fields still out of sync (live page checked 2026-12-20)
 
-Updating `fullDescription` / creating tiers via GraphQL needs a `user` (or `admin:org`) scope. Current `gh` token only has `gist read:org repo workflow`. Dashboard paste works without that.
+- "Why sponsor" still reads **"independent AI researcher"** → change to **"Independent Researcher"**.
+- "Why sponsor" still lists the retired cancer-foundation-model project → remove that phrase.
+- "Where money goes" bullets 2–3 still mention that project and "multimodal oncology work" → replace with the 5 bullets above.
+- Active work still contains the retired project's block and its "still training, still loading" line → delete it.
+- All 4 live tier descriptions mention that project → replace with the table above.
+- Live monthly tiers are the 4 above; the two one-time tiers are recommended only (create them in the dashboard if wanted).
+- Live Porcupine line is fine ("MIT, terminal-first, free model by default" + benchmark numbers); the description above uses the longer profile wording — either works.
+
+Note: the current `gh` token has no `user` scope, so dashboard edits must be pasted by hand
+(or a token with `user` scope can be provided for API updates).
