@@ -51,10 +51,6 @@ Safe autonomous AI agent, terminal-first. Sub-agents with live Web-of-Thought me
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=FFFFFF)](https://github.com/Abd0r/porcupineai)
 [![npm](https://img.shields.io/badge/npm-CB3837?style=flat-square&logo=npm&logoColor=FFFFFF)](https://www.npmjs.com/package/@porcupineai/porcupineai)
 
-### [ NANOG1 ] Cancer Foundation Model
-
-~200–300M parameter model trained on multimodal oncology data (histopathology, radiology, TCGA) via Quatrix. Still training, still loading.
-
 ## Math
 
 ### [ GA-1 ] Grounding Algebra 1
