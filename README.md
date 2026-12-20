@@ -55,6 +55,28 @@ Safe autonomous AI agent, terminal-first. Sub-agents with live Web-of-Thought me
 
 ~200–300M parameter model trained on multimodal oncology data (histopathology, radiology, TCGA) via Quatrix. Still training, still loading.
 
+## Math
+
+### [ GA-1 ] Grounding Algebra 1
+
+Lean 4 formalization for Mahler's Z-number problem: 318 audited GA-1 declarations (Laws 23–73) + 72 standalone zero-`sorry` modules, standard axioms only. Proven: universal linear complexity floor (≥ 1 − 1/log₂3 ≈ 0.369), positive-entropy sparse exclusions, stretched-exponential staircases beating Schlickewei's 1977 p-adic subspace theorem. The remaining 50/50 wall (β ≤ 1/2, positive entropy) is open and strictly equivalent to Mahler's 1968 Z-number conjecture — no proof of it is claimed.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=FFFFFF)](https://github.com/Abd0r/GA-1-Public)
+
+### [ COLLATZ ] No Nontrivial m-Cycles for m ≤ 126
+
+Hybrid 5-, 4-, 3- and 2-step 2-adic inverse launch-gates + 3-adic backward termination. Given Bařina's (2025) verification that every n < 2⁷¹ converges, there is no nontrivial Collatz m-cycle for m ≤ 126 (previous bounds: m ≤ 68, 75, 91, 95, 101). Paper + zero-`sorry` Lean 4 formalization. Archived Zenodo preprint is v0.01 (m ≤ 122); the repo carries the m ≤ 126 update.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=FFFFFF)](https://github.com/Abd0r/collatz-m-cycles-launch-gate)
+[![Zenodo v0.01](https://img.shields.io/badge/Zenodo_v0.01-0F6FC6?style=flat-square&logo=zenodo&logoColor=FFFFFF)](https://doi.org/10.5281/zenodo.24637571)
+
+### [ SYRACUSE ] Uniform Pointwise Fourier Decay for Tilted 3-Adic Syracuse Measures
+
+For independent positive geometric exponents α > log₂3, the depth-d Syracuse law satisfies max_{3∤ξ} |μ̂_d(ξ)| ≤ 2·d^(−γ) for some γ > 0 (certified at α = 2.00: 0.000944; 1.85: 0.000886; 1.77: 0.000823; 1.65: 0.000636) via two-step pairing at a stopping scale + valuation-overshoot estimate. Python/mpmath verifier.
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=FFFFFF)](https://github.com/Abd0r/syracuse-tilted-fourier-decay)
+[![Zenodo](https://img.shields.io/badge/Zenodo-0F6FC6?style=flat-square&logo=zenodo&logoColor=FFFFFF)](https://doi.org/10.5281/zenodo.24605430)
+
 ## Notes
 
 [![Notes](https://img.shields.io/badge/Notes-181717?style=flat-square&logo=github&logoColor=FFFFFF)](https://github.com/Abd0r/Notes)
