@@ -1,6 +1,6 @@
 # Syed Abdur Rehman Ali
 
-`17 · India · self-taught` · independent AI researcher
+`17 · India · self-taught` · Independent Researcher
 
 [![X](https://img.shields.io/badge/X-0F172A?style=for-the-badge&logo=x&logoColor=39FF14)](https://x.com/SyedAbdurR2hman)
 [![Hugging Face](https://img.shields.io/badge/HUGGING_FACE-0F172A?style=for-the-badge&logo=huggingface&logoColor=4ADE80)](https://huggingface.co/Abd0r)

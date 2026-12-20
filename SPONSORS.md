@@ -36,7 +36,7 @@ Assets live in this repo (`Abd0r/Abd0r`) so paths match the profile README.
 
 ## Why sponsor
 
-**Syed Abdur Rehman Ali** (`@Abd0r`) — 17, India, independent AI researcher. No lab. Solo work on [Porcupine](https://github.com/Abd0r/porcupineai) (the open-source safe-autonomy agent), architectures (Quatrix / SAVO / Q-Compass, FEA, GEKO) and **NanoG1** (cancer foundation model path). Open source when it helps.
+**Syed Abdur Rehman Ali** (`@Abd0r`) — 17, India, Independent Researcher. No lab. Solo work on [Porcupine](https://github.com/Abd0r/porcupineai) (the open-source safe-autonomy agent), architectures (Quatrix / SAVO / Q-Compass, FEA, GEKO) and **NanoG1** (cancer foundation model path). Open source when it helps.
 
 Sponsorship buys **time and compute** a 6GB-laptop stack cannot invent.
 
