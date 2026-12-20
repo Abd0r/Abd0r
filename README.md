@@ -8,19 +8,7 @@
 
 ### [ FEA ] Free Electron Absorption Architecture
 
-Transistor-free computing on hydrogen-terminated silicon. Electrons hop along bare-dimer dangling-bond wires; blocks capture single electrons incoherently, and storage is kept alive by in-fabric error-correcting refresh — memory and logic share the same atoms.
-
-**Current revision: V4 (`v4.0.0`) — a first-principles device contract. All results are simulations; nothing here has been fabricated or measured.**
-
-- **Pattern stability (DFT + HTST):** single DBs on half-passivated dimers flip 15–32×/yr at 82 °C; bare-dimer sites have no side to flip. The neighbouring-H damage hop is uphill (1.683 eV in, 0.326 eV uphill, 1.357 eV back) and self-heals: under 10⁻⁴ damaged over 10 yr up to 110 °C (neutral, g = 2).
-- **Wire transport:** π* hopping t = 188 meV (DFT); 0.27–0.35 µm (3C-SiC) to 0.92–1.97 µm (Si) wires, 1.5–9 ps transit.
-- **Thermal broadening:** σ = 139 meV at 300 K on Si → coherent logic retired; incoherent capture + destructive read/write-back; capture-state contract λ_c ≤ 60–95 meV.
-- **Storage:** DFT bare-dimer reorganisation energy λ = 0.36 eV (PBE). PC4 [4,3]⁴ peeling needs 23,040 ops/Word vs 126,816 for BCH(120,64) (5.5× fewer), closing 300 K retention for 0.5–1 ns steps (ceiling 28.8–32.1 °C; PC4 [5,4]⁴: 49.7–57.1 °C). Wider-gap route at λ = 0.05 eV (3C-SiC): τ ≈ 4.8×10⁷ s at 300 K.
-- **Density:** 7.68 × 16.1 nm pitch (2.8 meV budget); 5.38 × 15.36 nm Si and 3.70–4.93 × 11.70–14.17 nm 3C-SiC with 10 nm image-charge screening; 70 % array area efficiency → 0.89–1.44 TB in 16 stacked 3C-SiC layers.
-- **Logic:** 3-step dual-rail NAND at 5.9 aJ / 12.6 ns (adiabatic) or 21.5 aJ / 3.6 ns (fast); 283 / 78 TOPS/W local INT8 MAC.
-- **Whole chip:** 16-zone-group 24 h electro-thermal solver → Si gaming-ambient margin up to 69 °C (phone), 77 °C (laptop), 78 °C (desktop) at λ_s = 1.5 eV.
-
-Still open: capture state on Si, 300 K electron–phonon scattering along the wire, 3D buried-gate electrostatics, wafer-scale atomic lithography. No independent group has reproduced these calculations. Headline numbers from earlier revisions (e.g. 2.34 TB, 9.54 GHz, 52 ms retention) are superseded and withdrawn by V4.
+Transistor-free computing on hydrogen-terminated silicon: electrons hop along bare-dimer dangling-bond wires, single electrons are captured incoherently, and in-fabric ECC refresh keeps storage alive. V4 (`v4.0.0`, simulation-only device contract — nothing fabricated or measured): 0.89–1.44 TB in 16 stacked 3C-SiC layers, 283 TOPS/W local INT8 MAC, <10⁻⁴ pattern damage over 10 yr up to 110 °C. Capture state, 300 K wire scattering and buried-gate electrostatics are still open; earlier headline numbers (2.34 TB, 9.54 GHz, 52 ms) are withdrawn.
 
 [Repository](https://github.com/Abd0r/FEA) · [Zenodo v4.0.0](https://doi.org/10.5281/zenodo.24948304) · [Concept DOI](https://doi.org/10.5281/zenodo.21902251)
 
