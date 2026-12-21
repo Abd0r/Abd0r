@@ -46,10 +46,10 @@ Fine-tuning that skips samples the model already knows. Compute is routed to har
 
 ### [ CS ] Porcupine
 
-Fast, terminal-first autonomous AI agentic harness (`v0.2.0`) — rewritten as a single native Rust binary with ~5 ms cold starts and a 120 FPS cockpit TUI. Detached unlimited-step subagent swarm with live steer messaging, `Ask`/`Normal`/`Auto` permission modes, fail-closed auto-gate + Seatbelt/`bwrap` OS sandboxing, shadow-git `/undo`, 20 OAuth MCP connectors with auto-synced skills, aggressive prompt caching, and a live Discord bridge. Prior TS harness results: Aider Polyglot 86.2%, Terminal-Bench 80.8% (DeepSeek V4 Flash); legacy TypeScript source archived on `legacy-ts`.
+Fast, terminal-first autonomous AI agentic harness (`v0.2.1`) — rewritten as a single native Rust binary with ~5 ms cold starts and a 120 FPS cockpit TUI. Detached unlimited-step subagent swarm with live steer messaging, `Ask`/`Normal`/`Auto` permission modes, fail-closed auto-gate + Seatbelt/`bwrap` OS sandboxing, shadow-git `/undo`, 20 OAuth MCP connectors with auto-synced skills, 75 built-in skills, aggressive prompt caching, and a live Discord bridge. Prior TS harness results: Aider Polyglot 86.2%, Terminal-Bench 80.8% (DeepSeek V4 Flash); legacy TypeScript source archived on `legacy-ts`.
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=FFFFFF)](https://github.com/Abd0r/porcupineai)
-[![Release v0.2.0](https://img.shields.io/badge/Release-v0.2.0-FF7A33?style=flat-square&logo=rust&logoColor=FFFFFF)](https://github.com/Abd0r/porcupineai/releases/tag/v0.2.0)
+[![Release v0.2.1](https://img.shields.io/badge/Release-v0.2.1-FF7A33?style=flat-square&logo=rust&logoColor=FFFFFF)](https://github.com/Abd0r/porcupineai/releases/tag/v0.2.1)
 
 ## Math
 
