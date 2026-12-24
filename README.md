@@ -55,7 +55,7 @@ Fast, terminal-first autonomous AI agentic harness (`v0.2.2`) — rewritten as a
 
 ### [ GA-1 ] Grounding Algebra 1
 
-Lean 4 formalization for Mahler's Z-number problem: 318 audited GA-1 declarations (Laws 23–73) + 72 standalone zero-`sorry` modules, standard axioms only. Proven: universal linear complexity floor (≥ 1 − 1/log₂3 ≈ 0.369), positive-entropy sparse exclusions, stretched-exponential staircases beating Schlickewei's 1977 p-adic subspace theorem. The remaining 50/50 wall (β ≤ 1/2, positive entropy) is open and strictly equivalent to Mahler's 1968 Z-number conjecture — no proof of it is claimed.
+Lean 4 formalization for Mahler's Z-number problem: 318 audited GA-1 declarations (Laws 23–73) + 73 standalone zero-`sorry` modules, standard axioms only. Proven: universal linear complexity floor (≥ 1 − 1/log₂3 ≈ 0.369), positive-entropy sparse exclusions, stretched-exponential staircases beating Schlickewei's 1977 p-adic subspace theorem. Any positive {K, K+1} orbit with K ≥ 3 would give a Mahler Z-number, so excluding them (the remaining β ≤ 1/2 50/50 wall) is necessary for the conjecture, but not known to be enough (full Mahler is equivalent to the unrestricted Z-admissible wall) — no proof of the full conjecture is claimed.
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=FFFFFF)](https://github.com/Abd0r/GA-1-Public)
 
